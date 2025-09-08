@@ -1,0 +1,30 @@
+{
+  "name": "agentic-shopping-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npm run -w backend dev",
+    "start": "npm run -w backend start",
+    "build": "npm run -w agent build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SohamB-42/hackearth.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SohamB-42/hackearth/issues"
+  },
+  "homepage": "https://github.com/SohamB-42/hackearth#readme",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "scraper",
+    "agent",
+    "frontend"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "@agentic/agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@agentic/scraper": "file:../scraper",
+    "@langchain/openai": "^0.6.11",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.2",
+    "langchain": "^0.3.33",
+    "openai": "^4.104.0",
+    "pino": "^9.9.4",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
